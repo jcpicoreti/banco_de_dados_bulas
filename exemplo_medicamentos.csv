@@ -1,0 +1,6 @@
+id,nome_comercial,denominacao_generica,registro_anvisa,categoria_regulatoria,principio_ativo,concentracao,forma_farmaceutica,via_administracao,laboratorio,preco_pmc
+1,Dipirona Sódica,Dipirona Sódica,1.0147.0001,Referência,Dipirona Sódica,500mg,Comprimido,Oral,EMS,12.5
+2,Paracetamol,Paracetamol,1.0147.0002,Genérico,Paracetamol,750mg,Comprimido,Oral,Medley,8.9
+3,Ibuprofeno,Ibuprofeno,1.0147.0003,Similar,Ibuprofeno,600mg,Comprimido,Oral,Eurofarma,15.3
+4,Omeprazol,Omeprazol,1.0147.0004,Referência,Omeprazol,20mg,Cápsula,Oral,AstraZeneca,45.8
+5,Amoxicilina,Amoxicilina,1.0147.0005,Genérico,Amoxicilina,500mg,Cápsula,Oral,Neo Química,22.4

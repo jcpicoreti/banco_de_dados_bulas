@@ -1,0 +1,45 @@
+# Dependências necessárias para o sistema de scraping de medicamentos
+# Instale com: pip install -r requirements.txt
+
+# Web scraping e requests
+requests==2.31.0
+beautifulsoup4==4.12.2
+lxml==4.9.3
+selenium==4.15.2
+
+# Banco de dados
+sqlite3  # Já incluído no Python
+
+# Processamento de dados
+pandas==2.1.1
+numpy==1.24.3
+
+# Processamento de PDF (para extrair texto das bulas)
+PyPDF2==3.0.1
+pdfplumber==0.9.0
+
+# Análise de texto e NLP
+nltk==3.8.1
+spacy==3.7.1
+textract==1.6.5
+
+# Utilitários
+python-dotenv==1.0.0  # Para variáveis de ambiente
+schedule==1.2.0  # Para automatizar coletas
+tqdm==4.66.1  # Barras de progresso
+
+# API e web services
+flask==2.3.3  # Para criar APIs
+fastapi==0.103.2  # Alternativa moderna para APIs
+uvicorn==0.23.2  # Servidor ASGI para FastAPI
+
+# Validação de dados
+pydantic==2.4.2
+marshmallow==3.20.1
+
+# Logs e monitoramento
+loguru==0.7.2
+
+# Testes
+pytest==7.4.2
+pytest-cov==4.1.0

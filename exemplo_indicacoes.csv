@@ -1,0 +1,11 @@
+medicamento_id,indicacao,cid_10
+1,Dor de cabeça,R51
+1,Febre,R50
+2,Dor de cabeça,R51
+2,Febre,R50
+3,Dor muscular,M79.3
+3,Inflamação,M79.9
+4,Úlcera gástrica,K25
+4,Refluxo gastroesofágico,K21
+5,Infecção bacteriana,A49.9
+5,Pneumonia,J18.9

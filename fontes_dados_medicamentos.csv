@@ -1,0 +1,8 @@
+Nome,URL,Tipo_Dados,Formato,Acesso,Qualidade_Dados
+Bulário Eletrônico ANVISA,https://consultas.anvisa.gov.br/#/bulario/,Bulas oficiais PDF/estruturado,PDF/HTML/API,Gratuito/Público,Oficial/Muito Alta
+Dados Abertos - Medicamentos Registrados,https://dados.gov.br/dados/conjuntos-dados/medicamentos-registrados-no-brasil,Lista de medicamentos registrados,CSV/JSON,Gratuito/Público,Oficial/Alta
+ProDoctor Medicamentos,https://prodoctor.net/medicamentos/,Bulas revisadas tecnicamente,Web interface,Cadastro gratuito,Revisada/Alta
+Consulta Remédios,https://consultaremedios.com.br/bulas,Bulas e preços,Web interface,Gratuito,Comercial/Média
+BPS - Banco de Preços em Saúde,http://bps.saude.gov.br/,Preços de compras públicas,Web interface,Gratuito/Público,Oficial/Alta
+Guia Farma Digital API,https://webservice.guiadafarmaciadigital.com.br,Dados de medicamentos JSON,JSON API,Pago/Assinantes,Comercial/Alta
+ABCFARMA Web Service,https://webserviceabcfarma.org.br,Lista de produtos e preços,JSON API,Associados,Comercial/Alta
